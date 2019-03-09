@@ -1,4 +1,4 @@
-# Welcome to the veteran-volunteer-apollo-server wiki!
+# Welcome! 
 
 
 ## Table of Contents
