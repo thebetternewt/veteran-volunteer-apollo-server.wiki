@@ -16,5 +16,5 @@
 
 
 # Entity Relationship Diagrams
-* ERD
+* Pseudo-ERD
 [[https://github.com/thebetternewt/veteran-volunteer-apollo-server/blob/master/docs/images/VeteranVolunteerErd.png]]
