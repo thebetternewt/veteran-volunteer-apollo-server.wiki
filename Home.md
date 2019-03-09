@@ -1,4 +1,4 @@
-# Welcome to the Veteran-Volunteer Service System!
+# Welcome to the Veteran-Volunteer Service System
 
 
 ## Table of Contents
