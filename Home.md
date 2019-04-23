@@ -1,5 +1,4 @@
-# Welcome to the Veteran-Volunteer Service System
-
+# Military Family Volunteer System Wiki
 
 ## Table of Contents
 * [About](https://github.com/thebetternewt/veteran-volunteer-apollo-server/wiki/About)
