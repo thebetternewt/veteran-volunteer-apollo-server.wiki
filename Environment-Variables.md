@@ -3,7 +3,7 @@ The application allows for defining a few environment variables:
 ```
 MONGO_URI="mongodb+srv://admin:Psdfl2838fdP@cluster0-mdsdf8.mongodb.net/data?retryWrites=true"
 PORT=5000
-JWT_SECRET="dpfuhfoidjf"
+JWT_SECRET="mylittlesecret"
 ```
 
 `MONGO_URI` is **_required_**. This is the `srv` string from your MongoDB Atlas.
