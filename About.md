@@ -1,9 +1,9 @@
 ## Summary
-This system is designed to help match volunteers with the families of current and past United States Armed Forces personnel. 
+The Military Family Volunteer System (MFVS) is designed as a place for family members of of current and past United States Armed Forces personnel to post needs and connect them with volunteers who provide the types of services requested by these individuals.
 
-Service members or immediate family can sign up as Service Recipients and post needs to the system. A list qualified volunteers qualified for the need will be displayed by the system. The Service Recipient will be able to send a request to volunteers from this listing.
+Military service members and anyone in their household are considered eligible to register within MFVS. Individuals can sign up as Recipients and post needs within the system. After posting a need within the system, a Recipient can then search for volunteers who are able to provide the service to fulfill that need. Search results are based on the location served by the volunteers in the system and the types of services volunteers provide. Upon a search for a volunteer, a list of volunteers qualified for providing a service for the need will be displayed to the user (Recipient). The Recipient will be then be able to send a request to volunteers for them to fulfill the need. Volunteers are then able to respond to requests and approve or reject the request.
 
-Volunteers will sign up and create a volunteer profile. In the profile Volunteers will specify what services they can provide. Volunteers will also set the geographic area the volunteer is willing to service. Volunteers can browse available service requests and apply to assist. The recipient will accept service requests sent by volunteers. 
+Volunteers are also able to sign up and create a Volunteer profile. In the profile Volunteers specify what services they can provide. Volunteers will also set the geographic area the Volunteer is willing to serve. Volunteers can browse available needs and request to assist Recipients with their posted need. The Recipient can accept or reject requests sent by Volunteers. 
 
 Contact between the recipient and the volunteer will be established via this system.
 
