@@ -13,6 +13,5 @@
 [[https://github.com/thebetternewt/veteran-volunteer-apollo-server/blob/master/docs/images/CreateNeed.png]]
 
 
-# Entity Relationship Diagrams
-* Pseudo-ERD
-[[https://github.com/thebetternewt/veteran-volunteer-apollo-server/blob/master/docs/images/VeteranVolunteerErd.png]]
+# Entity Relationship Diagram
+[[https://github.com/thebetternewt/veteran-volunteer-apollo-server/blob/master/docs/images/ERD.png]]
